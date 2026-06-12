@@ -1,0 +1,15 @@
+# MinerU 输出目录
+output/
+
+# Python 虚拟环境
+mineru_env/
+
+# macOS
+.DS_Store
+
+# OMC 工作目录
+.omc/
+
+# Claude
+.claude/
+__pycache__/
